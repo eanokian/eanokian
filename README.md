@@ -43,7 +43,7 @@ I have six years of experience as a consultant for life sciences and pharma/biot
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
-![R Development & OOP (R6)](https://img.shields.io/badge/R%20Development%20%26%20OOP%20(R6)-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![OOP R6](https://img.shields.io/badge/OOP%20R6-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![Clinical & Statistical Programming](https://img.shields.io/badge/Clinical%20%26%20Statistical%20Programming-00599C?style=for-the-badge)
 ![ADaM](https://img.shields.io/badge/ADaM-4479A1?style=for-the-badge)
 ![R Package Development](https://img.shields.io/badge/R%20Package%20Development-276DC3?style=for-the-badge&logo=r&logoColor=white)
