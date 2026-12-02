@@ -2,9 +2,9 @@
 
 ## About
 
-R developer and software engineer with 15+ years of programming experience in R and Python, including clinical and statistical programming, Shiny application development, and production software delivery.
+R developer and software engineer with 15+ years of programming experience in R and Python, including clinical and statistical programming, Shiny application development, and production software development. My scientific and research interests include bioinformatics, genomics, machine learning, and clinical reporting.
 
-I have six years of experience as a consultant for life sciences and pharma/biotech organizations. I work effectively across collaborative, cross-functional teams and use modern development practices, including code review, automated testing, CI/CD, Git-based workflows, and agile methodologies.
+I have six years of experience as a consultant for life sciences and pharma/biotech organizations. I work effectively across collaborative, cross-functional teams and use modern development practices, including automated testing and reproducible workflows.
 
 ## Experience & Expertise
 
@@ -24,7 +24,7 @@ I have six years of experience as a consultant for life sciences and pharma/biot
 
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Shiny](https://img.shields.io/badge/Shiny-007BC2?style=for-the-badge&logo= posit&logoColor=white)
+![Shiny](https://img.shields.io/badge/Shiny-007BC2?style=for-the-badge&logo=shiny&logoColor=white)
 ![Snakemake](https://img.shields.io/badge/Snakemake-3C7A3C?style=for-the-badge&logo=snakemake&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
@@ -61,7 +61,8 @@ I have six years of experience as a consultant for life sciences and pharma/biot
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ezequiel%20Anokian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ezequielanokian/)
 [![ORCID](https://img.shields.io/badge/ORCID-0000--0003--0694--1867-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-0694-1867)
 [![Stack Overflow](https://img.shields.io/badge/Stack%20Overflow-Ezequiel-FE7A16?style=flat-square&logo=stackoverflow&logoColor=white)](https://stackoverflow.com/users/1811984/ezequiel)
+[![ResearchGate](https://img.shields.io/badge/ResearchGate-Ezequiel%20Anokian-00CCBB?style=flat-square&logo=researchgate&logoColor=white)](https://www.researchgate.net/profile/Ezequiel-Anokian?ev=hdr_xprf)
 
 ## Looking to Collaborate
 
-I'm interested in opportunities involving R or Python software development, clinical and statistical solutions, Shiny applications, package development, and open-source projects in the life sciences and pharma/biotech sectors.
+I'm interested in opportunities involving R or Python software development, clinical and statistical solutions, Shiny applications, package development, and open-source projects in the life sciences or healthcare sectors.
