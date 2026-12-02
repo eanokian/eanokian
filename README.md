@@ -20,6 +20,12 @@ I have six years of experience as a consultant for life sciences and pharma/biot
 - Open-source contributions
 - GitHub Copilot and Claude for AI-assisted software development
 
+## Featured Project
+
+### [Survival Analysis from Genetic Biomarkers](https://zek12.shinyapps.io/Survival/)
+
+An R Shiny application for survival analysis using genetic biomarker data.
+
 ## Interests
 
 - Pharmaceutical and life sciences software
@@ -27,6 +33,18 @@ I have six years of experience as a consultant for life sciences and pharma/biot
 - Reproducible research and data science
 - Open-source software
 - Production-grade R and Python applications
+
+## GitHub
+
+![GitHub Trophies](https://github-profile-repo.vercel.app/?username=eanokian&theme=dark)
+
+### Top Contributed Repositories
+
+![Top Contributed Repositories](https://github-contrib-stats.vercel.app/eanokian/contributed.svg?max_repos=8)
+
+## Connect
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Ezequiel%20Anokian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ezequielanokian/)
 
 ## Looking to Collaborate
 
