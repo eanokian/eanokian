@@ -20,6 +20,18 @@ I have six years of experience as a consultant for life sciences and pharma/biot
 - Open-source contributions
 - GitHub Copilot and Claude for AI-assisted software development
 
+## Tech Stack
+
+![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Shiny](https://img.shields.io/badge/Shiny-007BC2?style=for-the-badge&logo= posit&logoColor=white)
+![Snakemake](https://img.shields.io/badge/Snakemake-3C7A3C?style=for-the-badge&logo=snakemake&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/badge/CI%2FCD-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
+
+**Clinical & genomics tools:** GATK · WeCall · tidyverse · `tern`
+
 ## Highlighted Projects
 
 1. **[junco](https://github.com/johnsonandjohnson/junco)** — A `tern`-based package for clinical trial reporting.
