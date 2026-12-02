@@ -43,6 +43,21 @@ I have six years of experience as a consultant for life sciences and pharma/biot
 ![Bitbucket](https://img.shields.io/badge/Bitbucket-0052CC?style=for-the-badge&logo=bitbucket&logoColor=white)
 ![GitLab](https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
+![R Development & OOP (R6)](https://img.shields.io/badge/R%20Development%20%26%20OOP%20(R6)-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Clinical & Statistical Programming](https://img.shields.io/badge/Clinical%20%26%20Statistical%20Programming-00599C?style=for-the-badge)
+![ADaM](https://img.shields.io/badge/ADaM-4479A1?style=for-the-badge)
+![R Package Development](https://img.shields.io/badge/R%20Package%20Development-276DC3?style=for-the-badge&logo=r&logoColor=white)
+![Product Delivery](https://img.shields.io/badge/Product%20Delivery-6A5ACD?style=for-the-badge)
+![Code Reviews](https://img.shields.io/badge/Code%20Reviews-4B5563?style=for-the-badge)
+![Unit Testing (testthat)](https://img.shields.io/badge/Unit%20Testing%20(testthat)-25A162?style=for-the-badge)
+![Code Coverage](https://img.shields.io/badge/Code%20Coverage-2E8B57?style=for-the-badge)
+![Code Profiling & Optimization](https://img.shields.io/badge/Code%20Profiling%20%26%20Optimization-7B68EE?style=for-the-badge)
+![Agile](https://img.shields.io/badge/Agile-0052CC?style=for-the-badge)
+![SCRUM](https://img.shields.io/badge/SCRUM-6DB33F?style=for-the-badge)
+![Amazon Q](https://img.shields.io/badge/Amazon%20Q-232F3E?style=for-the-badge)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=for-the-badge)
+![GitHub Copilot](https://img.shields.io/badge/GitHub%20Copilot-181717?style=for-the-badge&logo=githubcopilot&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge)
 
 **Clinical & genomics tools:** GATK · WeCall · tidyverse · `tern`
 
