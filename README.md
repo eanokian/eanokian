@@ -65,6 +65,11 @@ I have six years of experience as a consultant for life sciences and pharma/biot
 4. **[Regenotype_NGS](https://github.com/eanokian/Regenotype_NGS)** — A Snakemake pipeline for re-genotyping using GATK and WeCall.
 5. **[dockerized_gatk_pipeline](https://github.com/eanokian/dockerized_gatk_pipeline)** — A Dockerized GATK pipeline.
 
+## Talks and Webinars
+
+- Speaker at the [RExPO23 conference](https://repo4.eu/rexpo23/); reviewed publication: [10.58647/DRUGREPO.24.1.0004](https://drugrepocentral.scienceopen.com/hosted-document?doi=10.58647/DRUGREPO.24.1.0004)
+- Speaker at Clarivate's drug repurposing webinar: [Harnessing Drug Repurposing](https://clarivate.com/life-sciences-healthcare/webinars/harnessing-drug-repurposing/)
+
 ## Interests
 
 - Pharmaceutical and life sciences software
