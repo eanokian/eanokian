@@ -45,6 +45,7 @@ An R Shiny application for survival analysis using genetic biomarker data.
 ## Connect
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Ezequiel%20Anokian-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ezequielanokian/)
+[![ORCID](https://img.shields.io/badge/ORCID-0000--0003--0694--1867-A6CE39?style=flat-square&logo=orcid&logoColor=white)](https://orcid.org/0000-0003-0694-1867)
 
 ## Looking to Collaborate
 
