@@ -20,11 +20,13 @@ I have six years of experience as a consultant for life sciences and pharma/biot
 - Open-source contributions
 - GitHub Copilot and Claude for AI-assisted software development
 
-## Featured Project
+## Highlighted Projects
 
-### [Survival Analysis from Genetic Biomarkers](https://zek12.shinyapps.io/Survival/)
-
-An R Shiny application for survival analysis using genetic biomarker data.
+1. **[junco](https://github.com/johnsonandjohnson/junco)** — A `tern`-based package for clinical trial reporting.
+2. **[tidytlg](https://github.com/pharmaverse/tidytlg)** — A pharmaverse package for TLG generation using the tidyverse.
+3. **[Survival Analysis from Genomic Biomarker Data](https://zek12.shinyapps.io/Survival/)** — An R Shiny app for survival analysis using genomic biomarker data.
+4. **[Regenotype_NGS](https://github.com/eanokian/Regenotype_NGS)** — A Snakemake pipeline for re-genotyping using GATK and WeCall.
+5. **[dockerized_gatk_pipeline](https://github.com/eanokian/dockerized_gatk_pipeline)** — A Dockerized GATK pipeline.
 
 ## Interests
 
