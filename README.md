@@ -24,7 +24,7 @@ I have six years of experience as a consultant for life sciences and pharma/biot
 
 ![R](https://img.shields.io/badge/R-276DC3?style=for-the-badge&logo=r&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Shiny](https://img.shields.io/badge/Shiny-007BC2?style=for-the-badge&logo=shiny&logoColor=white)
+![R Shiny](https://img.shields.io/badge/R%20Shiny-007BC2?style=for-the-badge&logo=rstudio&logoColor=white)
 ![Snakemake](https://img.shields.io/badge/Snakemake-3C7A3C?style=for-the-badge&logo=snakemake&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
